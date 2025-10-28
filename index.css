@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: peachpuff;
+}
+h1{
+    text-align: center;
+    padding: 10px;
+}
+p{
+    text-align: center;
+    padding: 10px;
+}
